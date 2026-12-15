@@ -1,0 +1,247 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #263b30;
+    color: #f0dfbd;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.subtitulo {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #c5a46b;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: clamp(25px, 5vw, 38px);
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.instrucao {
+    font-size: 15px;
+    color: #d2c4a7;
+}
+
+.cena {
+    height: 390px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+}
+
+.envelope {
+    position: relative;
+    width: min(540px, 88vw);
+    height: 270px;
+    background: #782e35;
+    border: 2px solid #c4a16a;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+
+.fundo-envelope {
+    position: absolute;
+    inset: 0;
+    background: #5c252d;
+    z-index: 1;
+}
+
+.carta {
+    position: absolute;
+    width: 86%;
+    height: 350px;
+    left: 7%;
+    top: -20px;
+    background: #eadbb9;
+    color: #543e30;
+    padding: 12px;
+    z-index: 2;
+    transition: transform 1.5s ease;
+    box-shadow: 0 0 12px #211a16;
+}
+
+.moldura {
+    height: 100%;
+    border: 1px solid #ad8955;
+    padding: 14px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.estrela {
+    color: #a47d42;
+    font-size: 18px;
+}
+
+.identidade {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #536346;
+}
+
+.carta h2 {
+    font-size: 34px;
+    font-weight: normal;
+    color: #873b3e;
+}
+
+.raminho {
+    color: #68784e;
+    font-size: 24px;
+}
+
+.mensagem {
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 300px;
+}
+
+.carta h3 {
+    color: #536346;
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.detalhes {
+    font-size: 12px;
+    line-height: 2;
+    text-align: left;
+}
+
+.final {
+    font-size: 13px;
+    font-style: italic;
+    color: #873b3e;
+}
+
+.assinatura {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.bolso {
+    position: absolute;
+    inset: 0;
+    background: #873940;
+    clip-path: polygon(0 0, 50% 65%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+    border-radius: 4px;
+}
+
+.aba {
+    position: absolute;
+    width: 100%;
+    height: 180px;
+    top: 0;
+    left: 0;
+    background: #9a4146;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    transform: rotateX(0deg);
+    transition: transform 0.8s ease;
+    z-index: 5;
+}
+
+.selo {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #c4a16a;
+    color: #782e35;
+    font-size: 27px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 85px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 6;
+    border: 3px double #eadbb9;
+    transition: opacity 0.3s;
+}
+
+.envelope.aberto .aba {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.envelope.aberto .carta {
+    transform: translateY(-230px);
+    transition-delay: 0.5s;
+    z-index: 4;
+}
+
+.envelope.aberto .selo {
+    opacity: 0;
+}
+
+button {
+    background: #873940;
+    border: 1px solid #c4a16a;
+    color: #f4e5c5;
+    padding: 15px 30px;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a24a4d;
+    transform: scale(1.04);
+}
+
+.rodape {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #c5a46b;
+}
+
+@media (max-width: 500px) {
+    .cena {
+        height: 350px;
+    }
+
+    .envelope {
+        height: 230px;
+    }
+
+    .carta {
+        height: 330px;
+    }
+
+    .envelope.aberto .carta {
+        transform: translateY(-205px);
+    }
+
+    .detalhes {
+        font-size: 10px;
+    }
+
+    .mensagem {
+        font-size: 12px;
+    }
+}
