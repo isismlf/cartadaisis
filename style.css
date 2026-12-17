@@ -52,8 +52,8 @@ h1 {
     position: relative;
     width: min(540px, 88vw);
     height: 270px;
-    background: #782e35;
-    border: 2px solid #c4a16a;
+    background: #8b0000;
+    border: 2px solid #ad823b;
     border-radius: 5px;
     margin-top: 50px;
 }
@@ -106,10 +106,78 @@ h1 {
     color: #873b3e;
 }
 
-.raminho {
-    color: #68784e;
-    font-size: 24px;
+/* CARTA VINTAGE */
+.moldura {
+    position: relative;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 35px 15px;
+    overflow: hidden;
 }
+
+/* RAMINHOS */
+.ramo {
+    position: absolute;
+    font-size: 32px;
+    z-index: 10;
+    opacity: 0.95;
+    pointer-events: none;
+}
+
+.ramo-superior {
+    top: 5px;
+    right: 8px;
+    transform: rotate(-35deg);
+}
+
+.ramo-inferior {
+    bottom: 5px;
+    left: 8px;
+    transform: rotate(145deg);
+}
+
+
+/* SELO DE CERA VINTAGE */
+.selo-carta {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+
+    width: 58px;
+    height: 58px;
+    border-radius: 45% 52% 48% 43%;
+
+    background:
+        radial-gradient(circle at 35% 30%,
+        #b75b54 0%,
+        #913b3b 35%,
+        #70262d 70%,
+        #4a1920 100%);
+
+    color: #e8c995;
+    border: 2px solid #a76e4d;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    box-shadow:
+        2px 4px 6px rgba(0,0,0,0.35),
+        inset 0 2px 4px rgba(255,220,180,0.2),
+        inset 0 -3px 5px rgba(30,0,0,0.3);
+
+    transform: rotate(-12deg);
+    z-index: 11;
+}
+
+
+
 
 .mensagem {
     font-size: 14px;
@@ -243,5 +311,171 @@ button:hover {
 
     .mensagem {
         font-size: 12px;
+    }
+}
+
+
+/* SELO DE CERA NA CARTA */
+
+/* SELO DE CERA VINTAGE */
+.selo-carta {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+
+    width: 58px;
+    height: 58px;
+    border-radius: 45% 52% 48% 43%;
+
+    background:
+        radial-gradient(circle at 35% 30%,
+        #b75b54 0%,
+        #913b3b 35%,
+        #70262d 70%,
+        #4a1920 100%);
+
+    color: #e8c995;
+    border: 2px solid #a76e4d;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    box-shadow:
+        2px 4px 6px rgba(0,0,0,0.35),
+        inset 0 2px 4px rgba(255,220,180,0.2),
+        inset 0 -3px 5px rgba(30,0,0,0.3);
+
+    transform: rotate(-12deg);
+    z-index: 11;
+}
+
+
+/* CORREÇÃO DA POSIÇÃO DOS RAMINHOS */
+.moldura {
+    position: relative !important;
+}
+
+.ramo {
+    position: absolute !important;
+    display: block !important;
+    width: 85px !important;
+    height: 65px !important;
+    z-index: 10 !important;
+    pointer-events: none;
+}
+
+.ramo-superior {
+    top: 5px !important;
+    right: 5px !important;
+    left: auto !important;
+    bottom: auto !important;
+    transform: rotate(-5deg);
+}
+
+.ramo-inferior {
+    bottom: 5px !important;
+    left: 5px !important;
+    top: auto !important;
+    right: auto !important;
+    transform: rotate(175deg);
+}
+
+
+/* ===== NOVO ENVELOPE VINTAGE ===== */
+
+.envelope {
+    width: min(620px, 90vw);
+    height: 310px;
+    background: #681f2b;
+    border: 2px solid #b18a50;
+    border-radius: 5px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Fundo interno */
+.fundo-envelope {
+    background: #541923;
+}
+
+/* Frente do envelope */
+.bolso {
+    background: linear-gradient(
+        145deg,
+        #873542,
+        #6d202d 70%
+    );
+    border-top: 1px solid #a96d57;
+}
+
+/* Aba superior */
+.aba {
+    background: linear-gradient(
+        135deg,
+        #98434a,
+        #762631
+    );
+}
+
+/* ===== CARTA MENOR QUE O ENVELOPE ===== */
+
+.carta {
+    width: 78%;
+    height: 280px;
+    left: 11%;
+    top: 15px;
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(139, 91, 45, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(135deg, #f1e4c6, #dfc99e 55%, #eee0bd);
+}
+
+/* Carta saindo do envelope */
+.envelope.aberto .carta {
+    transform: translateY(-220px);
+    transition-delay: 0.5s;
+}
+
+/* ===== SELO VERDE COM DETALHES DOURADOS ===== */
+
+.selo {
+    background: radial-gradient(
+        circle at 35% 30%,
+        #65794e,
+        #354b35 70%,
+        #243526
+    );
+
+    color: #e5c58a;
+    border: 3px double #c6a15f;
+
+    box-shadow:
+        0 3px 8px rgba(0, 0, 0, 0.4),
+        inset 0 0 6px rgba(220, 190, 130, 0.25);
+    
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 500px) {
+    .envelope {
+        height: 290px;
+    }
+
+    .carta {
+        height: 260px;
+    }
+
+    .envelope.aberto .carta {
+        transform: translateY(-190px);
     }
 }
