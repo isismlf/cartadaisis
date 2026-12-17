@@ -630,3 +630,123 @@ button:hover {
         transform: translateY(-180px);
     }
 }
+
+/* ===== AJUSTES PARA IPHONE ===== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding: 20px 10px;
+    }
+
+    .cena {
+        height: 390px;
+        width: 100%;
+    }
+
+    /* ENVELOPE */
+    .envelope {
+        width: 94vw;
+        max-width: 440px;
+        height: 245px;
+    }
+
+    /* CARTA */
+    .carta {
+        width: 88%;
+        left: 6%;
+        height: 310px;
+        top: 5px;
+        padding: 8px;
+    }
+
+    .moldura {
+        padding: 45px 12px 18px;
+        justify-content: space-evenly;
+        gap: 3px;
+    }
+
+    /* SELO */
+    .selo-carta {
+        width: 43px;
+        height: 43px;
+        top: 8px;
+        left: 8px;
+        font-size: 13px;
+    }
+
+    /* TEXTOS */
+    .identidade {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .estrela {
+        font-size: 14px;
+    }
+
+    .carta h2 {
+        font-size: 27px;
+    }
+
+    .mensagem {
+        font-size: 12px;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .carta h3 {
+        font-size: 17px;
+        letter-spacing: 1px;
+    }
+
+    .detalhes {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .final {
+        font-size: 12px;
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+    /* ASSINATURA */
+    .assinatura {
+        font-size: 13px;
+        line-height: 1.5;
+        margin-top: 3px;
+    }
+
+    .assinatura span {
+        display: inline-block;
+        font-size: 16px;
+        color: #762f35;
+        font-weight: bold;
+    }
+
+    /* RAMINHOS */
+    .ramo {
+        width: 48px !important;
+        height: 38px !important;
+    }
+
+    .ramo-inferior {
+        bottom: 3px !important;
+        left: 3px !important;
+    }
+
+    /* ANIMAÇÃO */
+    .envelope.aberto .carta {
+        transform: translateY(-210px);
+    }
+
+    button {
+        font-size: 11px;
+        padding: 13px 18px;
+    }
+}
